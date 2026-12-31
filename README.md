@@ -1,4 +1,4 @@
-[![Aman Kumar · Technical Artist, 3D Generalist and Blender Toolmaker](./mesh.svg)](https://amank12721.github.io/Aman.k/)
+[![Aman Kumar · Technical Artist and 3D Generalist](./mesh.svg)](https://amank12721.github.io/Aman.k/)
 
 <p align="center"><strong><a href="https://amank12721.github.io/Aman.k/">View my 3D portfolio ↗</a></strong> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/aman-kumar-91a510247/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/cg.insight/">Instagram</a></p>
 
