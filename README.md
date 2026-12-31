@@ -4,11 +4,7 @@
 
 ## Aman Kumar · 3D Generalist & Technical Artist
 
-- **Experience** - 4 years at Learning Pad / Fixity Technologies (Nov 2022 - Nov 2026), from part-time 3D Artist to full-time Technical Artist.
-- **Character animation** - I model and rig characters, then animate their expressions and movement.
-- **Product visualization** - I light and animate products to show their form and function.
-- **VR & real-time 3D** - I create interactive scenes and training simulations in Unity and Unreal Engine.
-- **Problem Solving & AI-Assisted Rapid Prototyping** - I use AI to quickly build and test solutions to 3D production problems.
+<img width="100%" src="./work-history.svg" alt="Learning Pad | Fixity Technologies. Technical Artist, full-time, May 2025 - Nov 2026. Asset validation, labeling and Unity optimization. Consultant, 3D Artist, Nov 2022 - May 2025. Educational animation and interactive 3D. Skills include character rigging, product lighting, VR, Python and AI-assisted rapid prototyping." />
 
 <p align="center">
 <a href="https://amank12721.github.io/Aman.k/portfolio/metahuman.mp4"><img width="32%" src="https://amank12721.github.io/Aman.k/portfolio/metahuman.webp" alt="Play MetaHuman Workflow - character creation and facial animation"/></a> &nbsp; <a href="https://amank12721.github.io/Aman.k/portfolio/Truck_Portfolio.mp4"><img width="32%" src="https://amank12721.github.io/Aman.k/portfolio/rumble-cover.webp" alt="Play RUMBLE - monster truck steering and suspension rig"/></a>
