@@ -2,7 +2,7 @@
 
 ## Aman Kumar · 3D Generalist & Technical Artist
 
-I model, rig and animate characters, light product shots and build interactive VR experiences. I also write tools that help artists move their work from a first sketch to a real-time scene.
+3D Generalist & Technical Artist creating characters, animations, immersive XR experiences and smarter production workflows.
 
 <p align="center">
 <a href="https://amank12721.github.io/Aman.k/portfolio/metahuman.mp4"><img width="47%" src="https://amank12721.github.io/Aman.k/portfolio/metahuman.webp" alt="Play MetaHuman Workflow — character creation and facial animation"/></a> &nbsp; <a href="https://amank12721.github.io/Aman.k/portfolio/Truck_Portfolio.mp4"><img width="47%" src="https://amank12721.github.io/Aman.k/portfolio/rumble-cover.webp" alt="Play RUMBLE — monster truck steering and suspension rig"/></a>
