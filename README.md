@@ -4,7 +4,9 @@
 
 ## Aman Kumar · 3D Generalist & Technical Artist
 
-**4 years at Learning Pad / Fixity Technologies** (Nov 2022 - Nov 2026). I started as a part-time 3D Artist creating educational models and animations, then moved into a full-time Technical Artist role focused on asset quality and Unity optimization.
+Over **4 years at Learning Pad / Fixity Technologies** (Nov 2022 - Nov 2026), I went from creating educational models and animations as a part-time **3D Artist** to checking asset quality and optimizing models, textures and shaders for Unity as a full-time **Technical Artist**.
+
+---
 
 - **Character animation** - I model and rig characters, then animate their expressions and movement.
 - **Product visualization** - I light and animate products to show their form and function.
