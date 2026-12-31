@@ -1,5 +1,3 @@
-[![Aman.k — Technical Artist and 3D Generalist. Play my 40-second showreel.](./aman-k.svg)](https://amank12721.github.io/Aman.k/portfolio/aman-kumar-reel.mp4)
-
 <p align="center"><strong><a href="https://amank12721.github.io/Aman.k/#work">Explore work ↗</a>　 ·　 <a href="https://amank12721.github.io/Aman.k/#about">Experience</a>　 ·　 <a href="https://amank12721.github.io/Aman.k/portfolio/Aman-Kumar-CV.pdf">Download CV ↓</a>　 ·　 <a href="https://amank12721.github.io/Aman.k/#contact">Get in touch ↗</a></strong></p>
 
 ## Selected work
@@ -31,4 +29,4 @@ I write Python tools for the tasks that come up repeatedly in production.
 
 ---
 
-**[Aman.k ↗](https://amank12721.github.io/Aman.k/)**　 ·　 [LinkedIn](https://www.linkedin.com/in/aman-kumar-91a510247/)　 ·　 [Instagram](https://www.instagram.com/cg.insight/)
+**[Portfolio ↗](https://amank12721.github.io/Aman.k/)**　 ·　 [LinkedIn](https://www.linkedin.com/in/aman-kumar-91a510247/)　 ·　 [Instagram](https://www.instagram.com/cg.insight/)
