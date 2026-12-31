@@ -1,5 +1,5 @@
 <p align="center">
-<img width="72%" src="./quickcomp.gif" alt="QuickCOMP - from a hand-drawn truck sketch to a 3D scene" />
+<img width="100%" src="./quickcomp-wide.gif" alt="QuickCOMP - from a hand-drawn truck sketch to a 3D scene" />
 </p>
 
 ## Aman Kumar · 3D Generalist & Technical Artist
