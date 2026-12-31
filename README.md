@@ -1,3 +1,5 @@
+<img width="100%" src="./quickcomp.gif" alt="QuickCOMP — from a hand-drawn truck sketch to a 3D scene" />
+
 <p align="center"><strong><a href="https://amank12721.github.io/Aman.k/#work">Explore work ↗</a>　 ·　 <a href="https://amank12721.github.io/Aman.k/#about">Experience</a>　 ·　 <a href="https://amank12721.github.io/Aman.k/portfolio/Aman-Kumar-CV.pdf">Download CV ↓</a>　 ·　 <a href="https://amank12721.github.io/Aman.k/#contact">Get in touch ↗</a></strong></p>
 
 ## Selected work
