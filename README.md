@@ -6,6 +6,7 @@
 - **Product visualization** — I light and animate products to show their form and function.
 - **VR & real-time 3D** — I create interactive scenes and training simulations in Unity and Unreal Engine.
 - **Production tools** — I automate asset checks, labeling and exports with Python.
+- **[3D Pipeline Development](https://amank12721.github.io/Aman.k/?category=technical-art#work)** — I build tools for asset search, camera animation and label sync across Blender, Unity and the web.
 
 <p align="center">
 <a href="https://amank12721.github.io/Aman.k/portfolio/metahuman.mp4"><img width="47%" src="https://amank12721.github.io/Aman.k/portfolio/metahuman.webp" alt="Play MetaHuman Workflow — character creation and facial animation"/></a> &nbsp; <a href="https://amank12721.github.io/Aman.k/portfolio/Truck_Portfolio.mp4"><img width="47%" src="https://amank12721.github.io/Aman.k/portfolio/rumble-cover.webp" alt="Play RUMBLE — monster truck steering and suspension rig"/></a>
