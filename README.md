@@ -10,7 +10,7 @@
 - **Problem Solving & AI-Assisted Rapid Prototyping** - I use AI to quickly build and test solutions to 3D production problems.
 
 <p align="center">
-<a href="https://amank12721.github.io/Aman.k/portfolio/metahuman.mp4"><img width="39%" src="https://amank12721.github.io/Aman.k/portfolio/metahuman.webp" alt="Play MetaHuman Workflow - character creation and facial animation"/></a> &nbsp; <a href="https://amank12721.github.io/Aman.k/portfolio/Truck_Portfolio.mp4"><img width="39%" src="https://amank12721.github.io/Aman.k/portfolio/rumble-cover.webp" alt="Play RUMBLE - monster truck steering and suspension rig"/></a>
+<a href="https://amank12721.github.io/Aman.k/portfolio/metahuman.mp4"><img width="32%" src="https://amank12721.github.io/Aman.k/portfolio/metahuman.webp" alt="Play MetaHuman Workflow - character creation and facial animation"/></a> &nbsp; <a href="https://amank12721.github.io/Aman.k/portfolio/Truck_Portfolio.mp4"><img width="32%" src="https://amank12721.github.io/Aman.k/portfolio/rumble-cover.webp" alt="Play RUMBLE - monster truck steering and suspension rig"/></a>
 </p>
 
 <p align="center"><a href="https://amank12721.github.io/Aman.k/">View portfolio ↗</a>　 ·　 <a href="https://amank12721.github.io/Aman.k/portfolio/Aman-Kumar-CV.pdf">CV</a>　 ·　 <a href="https://www.linkedin.com/in/aman-kumar-91a510247/">LinkedIn</a></p>
